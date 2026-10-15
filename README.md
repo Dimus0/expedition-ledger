@@ -16,3 +16,7 @@
     git branch -M main
     git push -u origin main
 ```
+
+Потрібно видалити pyproject.toml, src/ ul.lock для того щоб створити новий проект
+
+uv init . - це створе у папці enviroment for development yours own project
