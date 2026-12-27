@@ -7,7 +7,19 @@ authors = [
     { name = "Dimus0", email = "dimapugachevskiy08@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "alembic>=1.20.1",
+    "asyncpg>=0.32.0",
+    "fastapi>=0.168.5",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "pyjwt[crypto]>=2.15.1",
+    "redis[hiredis]>=8.2.1",
+    "sqlalchemy[asyncio]>=2.1.10",
+    "structlog>=26.1.0",
+    "uvicorn[standard]>=0.58.0",
+]
 
 [project.scripts]
 expedition-ledger = "expedition_ledger:main"
@@ -15,3 +27,10 @@ expedition-ledger = "expedition_ledger:main"
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.8",
+]

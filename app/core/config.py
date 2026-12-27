@@ -9,8 +9,11 @@ class Settings(BaseSettings):
         extra="ignore"
     )
 
-    PROJECT_NAME: str = "FastApi Template"
-    DEBUG: bool = False
-    DATABASE_URL: str = "postgresql+asyncpg://postgres:postgres@localhost:5432/fastapi-template"    
+    app_env: str = "dev"
+    DATABASE_URL: str
+    REDIS_URL: str
+    cache_ttl_seconds: int = 900
+    idempotency_ttl_seconds: int = 86400,
+    DEBUG: bool = True   
 
 settings = Settings()
