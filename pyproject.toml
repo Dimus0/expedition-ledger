@@ -1,5 +1,5 @@
 [project]
-name = "fastapi-template"
+name = "expedition-ledger"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -7,25 +7,11 @@ authors = [
     { name = "Dimus0", email = "dimapugachevskiy08@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = [
-    "aiosqlite>=0.22.1",
-    "asyncpg>=0.32.0",
-    "fastapi>=0.143.0",
-    "httpx>=0.28.1",
-    "pwdlib[argon2]>=0.3.1",
-    "pydantic-settings>=2.15.0",
-    "pytest>=9.1.1",
-    "pytest-asyncio>=1.4.0",
-    "sqlalchemy[asyncio]>=2.1.4",
-    "uvicorn[standard]>=0.54.0",
-]
+dependencies = []
 
 [project.scripts]
-fastapi-template = "app.main:app"
+expedition-ledger = "expedition_ledger:main"
 
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
-
-[tool.pyright]
-extraPaths = ["."]
